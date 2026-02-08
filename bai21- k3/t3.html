@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Đăng Ký</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form onsubmit="return checkPassword()">
+        <h2>Đăng ký</h2>
+
+        <label>Mật khẩu:</label><br>
+        <input type="password" id="password" required><br><br>
+
+        <label>Nhập lại mật khẩu:</label><br>
+        <input type="password" id="confirmPassword" required><br><br>
+
+        <p id="error" class="error"></p>
+
+        <button type="submit">Đăng ký</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
